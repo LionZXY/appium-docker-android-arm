@@ -1,4 +1,4 @@
-FROM ubuntu:noble-20251001
+FROM arm64v8/ubuntu:noble-20251001
 
 ENV DEBIAN_FRONTEND=noninteractive
 
@@ -48,7 +48,7 @@ RUN apt-get -qqy update && \
 #===============
 # Set JAVA_HOME
 #===============
-ENV JAVA_HOME="/usr/lib/jvm/java-17-openjdk-amd64" \
+ENV JAVA_HOME="/usr/lib/jvm/java-17-openjdk-arm64" \
     PATH=$PATH:$JAVA_HOME/bin
 
 #===============================
